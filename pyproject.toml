@@ -1,0 +1,18 @@
+[project]
+name = "hybrid-rag-invest-telangana"
+version = "1.0.0"
+description = "Hybrid (BM25 + vector) RAG assistant for the Invest Telangana Global Summit 2026 report"
+requires-python = ">=3.10"
+readme = "README.md"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "S"]
+ignore = ["S101"]
